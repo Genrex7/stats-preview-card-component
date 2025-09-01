@@ -12,6 +12,7 @@ This is a solution to the [Stats preview card component][stats-preview-card] cha
     - [Links](#links)
   - [My process](#my-process)
     - [Built with](#built-with)
+    - [What I learned](#what-i-learned)
     - [Useful resources](#useful-resources)
   - [Author](#author)
 
@@ -40,6 +41,31 @@ Your users should be able to:
 - ![CSS][css]
 - ![Google fonts][google-fonts]
 - ![Flexbox][flexbox]
+
+### What I learned
+
+1. I learned how to apply filter on a image by using `::after` pseudo element and applyint `absolute` and `relative` positioning, and then setting some `background-color` to the pseudo elemetn and providing it some opacity
+
+   ```css
+   .img-section {
+   	position: relative;
+   	flex: 1;
+   }
+   .img-section::after {
+   	content: '';
+   	position: absolute;
+   	top: 0;
+   	left: 0;
+   	width: 100%;
+   	height: 100%;
+
+   	background-color: var(--purple-500);
+   	opacity: 0.9;
+   	mix-blend-mode: multiply;
+   	pointer-events: none;
+   	border-radius: inherit;
+   }
+   ```
 
 ### Useful resources
 
